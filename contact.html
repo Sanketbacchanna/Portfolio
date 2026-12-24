@@ -43,12 +43,12 @@
                 <a href="mailto:sanketbacchanna@gmail.com" class="contact-link">
                     <i class="fa-solid fa-envelope"></i> sanketbacchanna@gmail.com
                 </a>
-                <a href="tel:+919353350845" class="contact-link">
-                    <i class="fa-solid fa-phone"></i> +91 9353350845
+                <a class="contact-link" data-phone-link>
+                    <i class="fa-solid fa-phone"></i> +91 <span data-phone-number></span>
                 </a>
                 <p class="contact-link contact-placeholder">
                     <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-                    <span>WhatsApp: [Add WhatsApp number]</span>
+                    <span data-phone-number></span>
                 </p>
             </div>
             <div class="social-links">
@@ -63,6 +63,15 @@
     <footer>
         <p>&copy; 2026 Sanket. Designed & Built with ❤️</p>
     </footer>
+    <script>
+        const phoneNumber = atob("OTM1MzM1MDg0NQ==");
+        document.querySelectorAll("[data-phone-number]").forEach((element) => {
+            element.textContent = phoneNumber;
+        });
+
+        const phoneLink = document.querySelector("[data-phone-link]");
+        if (phoneLink) phoneLink.href = `tel:+91${phoneNumber}`;
+    </script>
     <script src="script.js"></script>
 </body>
 
