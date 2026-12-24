@@ -878,10 +878,6 @@ section {
     color: var(--accent-color);
 }
 
-.contact-placeholder {
-    color: #8a94a6;
-}
-
 .contact-cta {
     margin-top: 2rem;
 }
