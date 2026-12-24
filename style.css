@@ -721,16 +721,13 @@ section {
 }
 
 .project-screenshot {
+    width: 100%;
     aspect-ratio: 16 / 9;
-    display: grid;
-    place-items: center;
-    border: 1px dashed rgba(0, 240, 255, 0.35);
+    display: block;
+    object-fit: cover;
+    border: 1px solid rgba(0, 240, 255, 0.2);
     border-radius: 10px;
     background: linear-gradient(135deg, rgba(0, 240, 255, 0.06), rgba(112, 0, 255, 0.08));
-    color: #a0aec0;
-    font-family: var(--font-mono);
-    font-size: 0.9rem;
-    text-align: center;
 }
 
 .project-content {
